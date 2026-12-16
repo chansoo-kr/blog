@@ -6,11 +6,26 @@ permalink: /projects/
 
 <section class="projects-section">
   <h1 class="projects-title">Projects</h1>
-  <p class="projects-intro">A selection of open source projects I've built and maintain across GitHub and GitLab.</p>
+  <p class="projects-intro">A selection of apps and open source projects I've built and maintain.</p>
 
   <ol class="project-list">
     <li class="project-row">
       <span class="project-row__index">01</span>
+      <div class="project-row__body">
+        <div class="project-row__head">
+          <h2><a href="https://www.flexinote.xyz/" target="_blank" rel="noopener">FlexiNote</a></h2>
+          <span class="project-row__year">Android · Google Play</span>
+        </div>
+        <p>A handwriting note-taking app for Android tablets, built for science and engineering students. Solve problems with a pen and get AI feedback line by line on where and why your work goes wrong — plus equation graphing, PDF annotation, and Google Drive sync.</p>
+        <div class="project-row__meta">
+          <span>Android</span><span>AI</span><span>Note-taking</span>
+        </div>
+      </div>
+      <a class="project-row__arrow" href="https://www.flexinote.xyz/" target="_blank" rel="noopener" aria-label="Open the FlexiNote website">↗</a>
+    </li>
+
+    <li class="project-row">
+      <span class="project-row__index">02</span>
       <div class="project-row__body">
         <div class="project-row__head">
           <h2><a href="https://gitlab.waffly.xyz/inner-voice/civic-ai/main" target="_blank" rel="noopener">Civic AI</a></h2>
@@ -25,7 +40,7 @@ permalink: /projects/
     </li>
 
     <li class="project-row">
-      <span class="project-row__index">02</span>
+      <span class="project-row__index">03</span>
       <div class="project-row__body">
         <div class="project-row__head">
           <h2><a href="https://github.com/chansoo-kr/Roblox-Supabase" target="_blank" rel="noopener">Roblox-Supabase</a></h2>
@@ -40,7 +55,7 @@ permalink: /projects/
     </li>
 
     <li class="project-row">
-      <span class="project-row__index">03</span>
+      <span class="project-row__index">04</span>
       <div class="project-row__body">
         <div class="project-row__head">
           <h2><a href="https://github.com/chansoo-kr/rpi-PMS7003" target="_blank" rel="noopener">rpi-PMS7003</a></h2>
@@ -55,7 +70,7 @@ permalink: /projects/
     </li>
 
     <li class="project-row">
-      <span class="project-row__index">04</span>
+      <span class="project-row__index">05</span>
       <div class="project-row__body">
         <div class="project-row__head">
           <h2><a href="https://github.com/chansoo-kr/SteamworksSDK" target="_blank" rel="noopener">SteamworksSDK</a></h2>
@@ -70,7 +85,7 @@ permalink: /projects/
     </li>
 
     <li class="project-row">
-      <span class="project-row__index">05</span>
+      <span class="project-row__index">06</span>
       <div class="project-row__body">
         <div class="project-row__head">
           <h2><a href="https://github.com/chansoo-kr/SteamworksSDK-Mirror" target="_blank" rel="noopener">SteamworksSDK-Mirror</a></h2>
